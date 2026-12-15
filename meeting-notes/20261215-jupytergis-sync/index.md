@@ -34,9 +34,9 @@ Please add new agenda items under the `New agenda items` heading!
 
 Your name / GitHub ID / affiliation
 
-* Name / GitHub ID / affiliation
-* Name / GitHub ID / affiliation
-* Name / GitHub ID / affiliation
+* Martin
+* Greg
+* Matt
 
 
 ## Agenda
@@ -46,18 +46,28 @@ Your name / GitHub ID / affiliation
   * Are there stale items that are no longer urgent?
   * Are there things we can change about the project board to make it more useful? Add
     more information? Remove steps?
-* _Please add more items if you have them!_
-
-
-### Status reports
-
-* Status
-* Status
-* Status
-
-
-### Requests for help or feedback
-
-* Help request
-* Help request
-* Help request
+* Funding for technical debt / architecture investment?
+    * Schema stuff!
+    * Monorepo stuff!
+    * UI designer?
+    * **Actual GIS user use case review**
+        * Tasha can help us find this?
+    * Documentation for better user/developer mental models
+        * What is a layer vs data source? Do we expose data sources in a different way in the UI?
+            * Expose data as 1st class, and give them a UI to pick how it visualizes
+            * GeoLibre has a nice system for adding layers that is very explicit and user-driven where ours is more abstract and involves guessing
+                * Why do we ask for min/max when adding layers
+    * Greg: **Biggest problem is data flow! No structure -- whoever opens the PR is doing data flow their own way. No centralized architecture. Lots of side effects. When you make a change to JGIS file we repaint all the layers!**
+        * **Centralized state store!!!** Every component managing its own state. Lots of repeated defensive checks, etc. I.e. all state changes go to a centralized state store and that syncs to the ydoc, and we never update state any other way! One correct way. Well-defined docs & LLM guidance to avoid incorrect usage.
+* Gaps in MapLibre/deck.gl to make default
+    * Really close!!!
+    * deck.gl v9 for now, v10 not ready
+    * Should we use v10 if it's in beta/rc?
+        * Greg: Plan was to switch @ beta
+    * featureStore BS: currently using Docker to run postgis / tipg
+        * Challenge: the design is very convoluted. We have multiple layers that are doing weird sync stuff between memory / DB. DeckGL editing is not as simple as openlayers
+* JupyterGIS load time / bundle size
+    * The JLab loading indicator only shows up after downloads, and this can be disconcerting
+    * Can we lazy load more stuff?
+        * Is GDAL-WASM being lazy loaded?
+    * Split package up more? Break renderer adapters to separate packages
