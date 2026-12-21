@@ -54,7 +54,7 @@ Your name / GitHub ID / affiliation
 * Notebook Link: https://notebook.link/@martinRenou/jupytergis-openeo-gallery
   * https://github.com/geojupyter/openeo-gallery/
 * schema version bump, when?
-    * Editing schema for the deckgl PR! 
+    * Editing schema for the deckgl PR!
 * linter/formatter benchmarked
     * https://github.com/geojupyter/jupytergis/issues/1999
     * oxc more drop-in compatible (no naming convention rule yet)
