@@ -26,29 +26,34 @@ Please add new agenda items under the `New agenda items` heading!
 
 ## Attendees
 
-Your name / GitHub ID / affiliation / icebreaker
+Your name / GitHub ID / affiliation
 
-* Name / GitHub ID / affiliation / ?
-* Name / GitHub ID / affiliation / ?
-* Name / GitHub ID / affiliation / ?
-* Name / GitHub ID / affiliation / ?
+* Matt / `@mfisher87` / DSE
+* Greg / `@gjmooney` / QuantStack
 
 
-### Standing items
+## Agenda & notes
 
-- [ ]
-
-
-### Follow-up from previous meeting(s)
-
-- [ ]
-
-
-### New agenda items
-
-- [ ]
-
-
-### Pushed to next meeting
-
-- [ ]
+- Prettier/eslint
+    - Out of date AF -- prettier config is pretty broken
+        - pnpm is calling out deprecated packages, confronting us daily with how old our stack is :)
+    - New tooling -- biome / oxc
+        - https://oxc.rs/docs/guide/usage/formatter.html
+- FOSS4G
+    - deck.gl
+    - STAC aggregations (https://github.com/stac-api-extensions/aggregation)
+- deck gl PR
+    - https://github.com/geojupyter/jupytergis/pull/1973
+    - Wait for v10? Support for projections, more "magic" to help us do lonboard-style geodataframe viz.
+    - integrate with maplibre -- when doing "add layer" you can choose to add a deckgl layer
+        - Move towards a more transparent solution -- the user doesn't need to know about the renderer when adding layers!
+            - Matt & Greg agree. We think Martin agrees too but we should chat!
+        - 3d layers? Are they vector layers? (yes)
+            - Call height "elevation"? Is it unitless? Should we match projection units? If unitless, should we use a more generic term like "extrusion length"
+- Reworking out schemas
+    - Decouple renderers
+    - Decouple symbology
+    - Find a way to reuse schema 
+    - Get rid of RJSF?
+- 
+- /
