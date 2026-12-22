@@ -53,7 +53,7 @@ Your name / GitHub ID / affiliation
 - Reworking out schemas
     - Decouple renderers
     - Decouple symbology
-    - Find a way to reuse schema 
+    - Find a way to reuse schema
     - Get rid of RJSF?
-- 
+-
 - /
