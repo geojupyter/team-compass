@@ -58,7 +58,7 @@ Your name / GitHub ID / affiliation
     * What does MapLibre give us that deck.gl doesn't?
         * Basemaps! https://vis.gl/tangram.gl ?
             * What kinda basemaps does tangram support?
-                * Confusing that tangram doesn' specify what it means by basemap :x
+                * Confusing that tangram doesn't specify what it means by basemap :x
     * Is this a deck.gl issue?
         * Greg: The MapLibreOverview class lacks the custom view option
         * Greg & Matt will meet tomorrow to open an issue
